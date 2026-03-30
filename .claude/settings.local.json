@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm view:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(/Users/mervecicektakan/Desktop/counting-oz/src/App.jsx:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
